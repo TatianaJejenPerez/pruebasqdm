@@ -1,0 +1,117 @@
+﻿periodo,nit,razon_social_fact,producto,cantidad,ingresos,tipo_licenciamiento,tipo_movimiento,tecnologia,cartera
+2026-01,900123111,AgroAndes SAS,Internet Fijo,3,180000,Cloud,Base,Móvil,Masivo
+2026-01,900123111,AgroAndes SAS,Cloud,2,320000,VAS,Alta,Fijo,Masivo
+2026-01,900123111,AgroAndes SAS,Colaboración,1,950000,Pospago,Renovación,Móvil,Masivo
+2026-01,900123111,AgroAndes SAS,Móvil Empresa,50,320000,VAS,Renovación,Fijo,B2B
+2026-02,900123111,AgroAndes SAS,Internet Fijo,3,450000,Bundle,Base,Fijo,B2B
+2026-02,900123111,AgroAndes SAS,Cloud,1,320000,Pospago,Renovación,Móvil,B2B
+2026-02,900123111,AgroAndes SAS,Colaboración,2,700000,Cloud,Renovación,Móvil,B2B
+2026-02,900123111,AgroAndes SAS,Móvil Empresa,20,950000,Cloud,Renovación,Fijo,B2B
+2026-03,900123111,AgroAndes SAS,Internet Fijo,10,700000,VAS,Renovación,Móvil,B2B
+2026-03,900123111,AgroAndes SAS,Cloud,3,700000,VAS,Alta,Móvil,B2B
+2026-03,900123111,AgroAndes SAS,Colaboración,5,180000,Pospago,Base,Fijo,B2B
+2026-03,900123111,AgroAndes SAS,Móvil Empresa,10,950000,Bundle,Base,Móvil,B2B
+2026-01,900123112,Retail Nova SAS,Voz Fija,5,320000,VAS,Alta,Móvil,Masivo
+2026-01,900123112,Retail Nova SAS,Ciberseguridad,10,250000,Cloud,Base,Móvil,B2B
+2026-02,900123112,Retail Nova SAS,Voz Fija,1,180000,Bundle,Alta,Fijo,Masivo
+2026-02,900123112,Retail Nova SAS,Ciberseguridad,1,180000,Cloud,Renovación,Fijo,B2B
+2026-03,900123112,Retail Nova SAS,Voz Fija,1,250000,Bundle,Base,Móvil,Masivo
+2026-03,900123112,Retail Nova SAS,Ciberseguridad,2,450000,Bundle,Renovación,Fijo,B2B
+2026-01,900123113,LogiTrans Colombia,Cloud,1,320000,Cloud,Renovación,Móvil,B2B
+2026-01,900123113,LogiTrans Colombia,Ciberseguridad,1,180000,Bundle,Base,Fijo,B2B
+2026-01,900123113,LogiTrans Colombia,Colaboración,5,250000,Pospago,Alta,Fijo,Masivo
+2026-01,900123113,LogiTrans Colombia,Voz Fija,5,180000,Pospago,Base,Fijo,B2B
+2026-02,900123113,LogiTrans Colombia,Cloud,1,950000,Cloud,Alta,Móvil,B2B
+2026-02,900123113,LogiTrans Colombia,Ciberseguridad,2,450000,Cloud,Alta,Fijo,B2B
+2026-02,900123113,LogiTrans Colombia,Colaboración,3,320000,Cloud,Base,Fijo,B2B
+2026-02,900123113,LogiTrans Colombia,Voz Fija,10,120000,VAS,Renovación,Móvil,B2B
+2026-03,900123113,LogiTrans Colombia,Cloud,10,950000,Bundle,Renovación,Fijo,B2B
+2026-03,900123113,LogiTrans Colombia,Ciberseguridad,2,450000,Bundle,Renovación,Fijo,Masivo
+2026-03,900123113,LogiTrans Colombia,Colaboración,10,250000,Pospago,Renovación,Móvil,Masivo
+2026-03,900123113,LogiTrans Colombia,Voz Fija,1,250000,VAS,Alta,Móvil,Masivo
+2026-01,900123114,Farmatech Integral,Cloud,1,950000,Cloud,Renovación,Fijo,B2B
+2026-01,900123114,Farmatech Integral,Voz Fija,3,450000,VAS,Renovación,Fijo,B2B
+2026-02,900123114,Farmatech Integral,Cloud,2,950000,Cloud,Base,Fijo,Masivo
+2026-02,900123114,Farmatech Integral,Voz Fija,2,450000,Cloud,Renovación,Móvil,B2B
+2026-03,900123114,Farmatech Integral,Cloud,1,120000,Pospago,Alta,Móvil,B2B
+2026-03,900123114,Farmatech Integral,Voz Fija,1,250000,Cloud,Renovación,Fijo,B2B
+2026-01,900123115,Industrias Orbe,Móvil Empresa,10,950000,Cloud,Alta,Móvil,Masivo
+2026-01,900123115,Industrias Orbe,Internet Fijo,1,250000,Cloud,Base,Móvil,Masivo
+2026-01,900123115,Industrias Orbe,Cloud,10,120000,Bundle,Alta,Fijo,B2B
+2026-01,900123115,Industrias Orbe,Voz Fija,5,180000,Cloud,Renovación,Fijo,Masivo
+2026-02,900123115,Industrias Orbe,Móvil Empresa,50,950000,VAS,Alta,Fijo,B2B
+2026-02,900123115,Industrias Orbe,Internet Fijo,25,120000,Pospago,Renovación,Fijo,B2B
+2026-02,900123115,Industrias Orbe,Cloud,1,950000,Bundle,Alta,Móvil,B2B
+2026-02,900123115,Industrias Orbe,Voz Fija,5,250000,Bundle,Renovación,Móvil,B2B
+2026-03,900123115,Industrias Orbe,Móvil Empresa,10,450000,Pospago,Renovación,Móvil,B2B
+2026-03,900123115,Industrias Orbe,Internet Fijo,5,700000,Cloud,Renovación,Fijo,Masivo
+2026-03,900123115,Industrias Orbe,Cloud,5,180000,Pospago,Base,Fijo,Masivo
+2026-03,900123115,Industrias Orbe,Voz Fija,25,120000,Bundle,Alta,Fijo,B2B
+2026-01,900123116,SmartCity Soluciones,Colaboración,5,700000,Cloud,Alta,Fijo,B2B
+2026-01,900123116,SmartCity Soluciones,Internet Fijo,2,180000,Pospago,Alta,Móvil,Masivo
+2026-01,900123116,SmartCity Soluciones,Cloud,25,120000,Pospago,Base,Móvil,Masivo
+2026-01,900123116,SmartCity Soluciones,Voz Fija,5,450000,Bundle,Renovación,Móvil,B2B
+2026-02,900123116,SmartCity Soluciones,Colaboración,5,450000,Cloud,Renovación,Fijo,Masivo
+2026-02,900123116,SmartCity Soluciones,Internet Fijo,2,450000,Bundle,Base,Fijo,B2B
+2026-02,900123116,SmartCity Soluciones,Cloud,3,120000,Cloud,Base,Fijo,Masivo
+2026-02,900123116,SmartCity Soluciones,Voz Fija,3,180000,Pospago,Alta,Móvil,B2B
+2026-03,900123116,SmartCity Soluciones,Colaboración,1,950000,VAS,Alta,Móvil,B2B
+2026-03,900123116,SmartCity Soluciones,Internet Fijo,1,320000,Pospago,Base,Móvil,B2B
+2026-03,900123116,SmartCity Soluciones,Cloud,25,700000,Bundle,Alta,Móvil,Masivo
+2026-03,900123116,SmartCity Soluciones,Voz Fija,2,320000,Cloud,Alta,Móvil,B2B
+2026-01,900123117,Distribuciones Delta,Colaboración,2,120000,Cloud,Base,Fijo,B2B
+2026-01,900123117,Distribuciones Delta,Móvil Empresa,20,250000,Pospago,Alta,Fijo,B2B
+2026-02,900123117,Distribuciones Delta,Colaboración,2,,VAS,Alta,Fijo,B2B
+2026-02,900123117,Distribuciones Delta,Móvil Empresa,50,,VAS,Base,Fijo,Masivo
+2026-03,900123117,Distribuciones Delta,Colaboración,5,450000,Cloud,Renovación,Móvil,B2B
+2026-03,900123117,Distribuciones Delta,Móvil Empresa,10,250000,Cloud,Alta,Móvil,B2B
+2026-01,900123118,Constructora Horizonte,Internet Fijo,1,950000,Pospago,Base,Fijo,B2B
+2026-01,900123118,Constructora Horizonte,Móvil Empresa,50,120000,VAS,Renovación,Fijo,B2B
+2026-01,900123118,Constructora Horizonte,Colaboración,10,450000,Bundle,Alta,Fijo,B2B
+2026-01,900123118,Constructora Horizonte,Cloud,1,120000,Bundle,Base,Móvil,Masivo
+2026-02,900123118,Constructora Horizonte,Internet Fijo,1,950000,VAS,Base,Fijo,B2B
+2026-02,900123118,Constructora Horizonte,Móvil Empresa,5,250000,VAS,Alta,Fijo,B2B
+2026-02,900123118,Constructora Horizonte,Colaboración,5,700000,Bundle,Renovación,Móvil,B2B
+2026-02,900123118,Constructora Horizonte,Cloud,1,320000,Cloud,Renovación,Móvil,Masivo
+2026-03,900123118,Constructora Horizonte,Internet Fijo,3,950000,VAS,Renovación,Fijo,B2B
+2026-03,900123118,Constructora Horizonte,Móvil Empresa,10,250000,Cloud,Base,Fijo,B2B
+2026-03,900123118,Constructora Horizonte,Colaboración,1,120000,VAS,Base,Fijo,B2B
+2026-03,900123118,Constructora Horizonte,Cloud,10,120000,Cloud,Renovación,Móvil,Masivo
+2026-01,900123119,Café Monteluna,Colaboración,3,120000,Bundle,Alta,Móvil,B2B
+2026-01,900123119,Café Monteluna,Móvil Empresa,20,120000,VAS,Renovación,Móvil,B2B
+2026-02,900123119,Café Monteluna,Colaboración,2,120000,Bundle,Base,Fijo,B2B
+2026-02,900123119,Café Monteluna,Móvil Empresa,5,250000,Cloud,Base,Fijo,B2B
+2026-03,900123119,Café Monteluna,Colaboración,25,450000,Pospago,Alta,Móvil,B2B
+2026-03,900123119,Café Monteluna,Móvil Empresa,5,180000,Cloud,Alta,Móvil,B2B
+2026-01,900123120,Grupo Educa Red,Voz Fija,25,700000,Cloud,Base,Móvil,B2B
+2026-01,900123120,Grupo Educa Red,Internet Fijo,10,250000,Bundle,Alta,Móvil,Masivo
+2026-01,900123120,Grupo Educa Red,Colaboración,25,700000,Bundle,Renovación,Fijo,Masivo
+2026-01,900123120,Grupo Educa Red,Móvil Empresa,10,450000,Pospago,Alta,Fijo,B2B
+2026-02,900123120,Grupo Educa Red,Voz Fija,2,700000,Pospago,Base,Móvil,Masivo
+2026-02,900123120,Grupo Educa Red,Internet Fijo,10,120000,Pospago,Renovación,Fijo,B2B
+2026-02,900123120,Grupo Educa Red,Colaboración,1,250000,Cloud,Alta,Fijo,Masivo
+2026-02,900123120,Grupo Educa Red,Móvil Empresa,50,450000,VAS,Alta,Móvil,B2B
+2026-03,900123120,Grupo Educa Red,Voz Fija,25,700000,Bundle,Alta,Móvil,B2B
+2026-03,900123120,Grupo Educa Red,Internet Fijo,3,950000,Pospago,Base,Móvil,B2B
+2026-03,900123120,Grupo Educa Red,Colaboración,10,450000,Bundle,Alta,Fijo,B2B
+2026-03,900123120,Grupo Educa Red,Móvil Empresa,20,250000,Bundle,Alta,Móvil,B2B
+2026-01,900123121,Textiles Prisma,Móvil Empresa,20,700000,VAS,Base,Móvil,B2B
+2026-01,900123121,Textiles Prisma,Internet Fijo,1,950000,Bundle,Base,Fijo,B2B
+2026-01,900123121,Textiles Prisma,Voz Fija,2,120000,Cloud,Alta,Móvil,B2B
+2026-02,900123121,Textiles Prisma,Móvil Empresa,10,320000,Pospago,Renovación,Fijo,B2B
+2026-02,900123121,Textiles Prisma,Internet Fijo,5,700000,VAS,Base,Fijo,Masivo
+2026-02,900123121,Textiles Prisma,Voz Fija,10,950000,VAS,Alta,Móvil,B2B
+2026-03,900123121,Textiles Prisma,Móvil Empresa,50,320000,Pospago,Alta,Fijo,B2B
+2026-03,900123121,Textiles Prisma,Internet Fijo,3,700000,Cloud,Base,Fijo,B2B
+2026-03,900123121,Textiles Prisma,Voz Fija,3,250000,VAS,Alta,Móvil,B2B
+2026-01,900123122,ServiExpress SAS,Móvil Empresa,5,180000,VAS,Base,Móvil,B2B
+2026-01,900123122,ServiExpress SAS,Ciberseguridad,3,320000,Pospago,Base,Móvil,B2B
+2026-01,900123122,ServiExpress SAS,Internet Fijo,1,950000,VAS,Alta,Fijo,Masivo
+2026-02,900123122,ServiExpress SAS,Móvil Empresa,10,250000,Bundle,Base,Móvil,Masivo
+2026-02,900123122,ServiExpress SAS,Ciberseguridad,1,250000,VAS,Base,Fijo,Masivo
+2026-02,900123122,ServiExpress SAS,Internet Fijo,5,320000,Bundle,Renovación,Fijo,B2B
+2026-03,900123122,ServiExpress SAS,Móvil Empresa,50,700000,Bundle,Renovación,Móvil,B2B
+2026-03,900123122,ServiExpress SAS,Ciberseguridad,5,120000,Bundle,Alta,Móvil,B2B
+2026-03,900123122,ServiExpress SAS,Internet Fijo,2,250000,VAS,Base,Móvil,B2B
+2026-03,900123112,Retailnova S.A.S,Cloud,1,320000,Cloud,Alta,Fijo,B2B
+2026-03,900123120,Grupo EducaRed,Ciberseguridad,1,250000,VAS,Alta,Móvil,B2B

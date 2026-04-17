@@ -1,0 +1,46 @@
+﻿fecha,nit,campania,canal_contacto,senal,intencion,probabilidad_cierre,observacion
+2026-02-16,900123121,Migración Cloud,Evento,Sin respuesta,Ninguna,0.15,Pide cotización
+2026-02-11,900123121,Upsell Ciber,WhatsApp,Sin respuesta,Ninguna,0.8,Pide cotización
+2026-02-22,900123118,Renovación Móvil,Evento,Click landing,Media,0.3,Interés en bundle
+2026-02-22,900123113,Upsell Ciber,Llamada,Click landing,Baja,0.45,Sin feedback
+2026-02-02,900123114,Renovación Móvil,Evento,Formulario diligenciado,Media,0.6,Solicita visita
+2026-02-04,900123116,Renovación Móvil,Llamada,Sin respuesta,Baja,0.3,Sin feedback
+2026-03-13,900123119,Convergencia Pyme,Email,Llamada contestada,Media,0.6,Revisar cartera
+2026-03-01,900123121,Renovación Móvil,Llamada,Apertura email,Media,0.15,Revisar cartera
+2026-03-03,900123122,Renovación Móvil,Email,Apertura email,Ninguna,0.8,Revisar cartera
+2026-02-16,900123118,Upsell Ciber,WhatsApp,Click landing,Media,0.8,Interés en bundle
+2026-03-17,900123122,Renovación Móvil,Email,Sin respuesta,Alta,0.15,Pide cotización
+2026-03-09,900123114,Upsell Ciber,Llamada,Click landing,Baja,0.8,Revisar cartera
+2026-02-08,900123122,Upsell Ciber,Email,Llamada contestada,Media,0.6,Solicita visita
+2026-03-11,900123114,Upsell Ciber,Email,Sin respuesta,Baja,0.6,Solicita visita
+2026-03-14,900123116,Convergencia Pyme,Evento,Sin respuesta,Media,0.8,Pide cotización
+2026-02-27,900123111,Migración Cloud,Email,Apertura email,Media,0.6,Revisar cartera
+2026-02-17,900123112,Convergencia Pyme,Evento,Llamada contestada,Media,0.6,Interés en bundle
+2026-02-22,900123122,Renovación Móvil,Llamada,Formulario diligenciado,Media,0.15,Solicita visita
+2026-03-05,900123122,Upsell Ciber,WhatsApp,Formulario diligenciado,Media,0.45,Pide cotización
+2026-03-02,900123114,Convergencia Pyme,Llamada,Llamada contestada,Alta,0.8,Revisar cartera
+2026-02-12,900123120,Convergencia Pyme,Evento,Formulario diligenciado,Alta,0.8,Pide cotización
+2026-02-04,900123117,Convergencia Pyme,Email,Sin respuesta,Media,0.6,Interés en bundle
+2026-02-04,900123122,Convergencia Pyme,Evento,Formulario diligenciado,Baja,0.15,Interés en bundle
+2026-02-22,900123113,Convergencia Pyme,WhatsApp,Sin respuesta,Ninguna,0.15,Solicita visita
+2026-02-25,900123121,Migración Cloud,Llamada,Formulario diligenciado,Media,0.15,Interés en bundle
+2026-02-18,900123112,Upsell Ciber,Llamada,Formulario diligenciado,Alta,0.8,Pide cotización
+2026-02-23,900123117,Migración Cloud,Evento,Apertura email,Alta,0.6,Pide cotización
+2026-03-07,900123116,Renovación Móvil,WhatsApp,Llamada contestada,Baja,0.6,Interés en bundle
+2026-02-27,900123121,Convergencia Pyme,Evento,Apertura email,Ninguna,0.15,Revisar cartera
+2026-02-04,900123112,Migración Cloud,WhatsApp,Apertura email,Baja,0.45,Solicita visita
+2026-03-12,900123116,Upsell Ciber,Llamada,Llamada contestada,Baja,0.45,Interés en bundle
+2026-03-11,900123122,Upsell Ciber,Email,Click landing,Alta,0.6,Revisar cartera
+2026-02-17,900123117,Renovación Móvil,Evento,Click landing,Ninguna,0.3,Interés en bundle
+2026-02-20,900123122,Convergencia Pyme,WhatsApp,Llamada contestada,Baja,0.6,Solicita visita
+2026-02-06,900123120,Convergencia Pyme,Evento,Click landing,Media,0.6,Interés en bundle
+2026-02-03,900123121,Renovación Móvil,Llamada,Click landing,Ninguna,0.15,Interés en bundle
+2026-03-12,900123115,Upsell Ciber,WhatsApp,Apertura email,Ninguna,0.6,Revisar cartera
+2026-02-15,900123113,Convergencia Pyme,Evento,Formulario diligenciado,Media,0.8,Interés en bundle
+2026-02-19,900123115,Migración Cloud,Llamada,Llamada contestada,Baja,0.45,Pide cotización
+2026-02-16,900123118,Convergencia Pyme,WhatsApp,Click landing,Media,0.45,Sin feedback
+2026-02-21,900123114,Upsell Ciber,Evento,Llamada contestada,Media,0.8,Sin feedback
+2026-03-14,900123114,Upsell Ciber,Evento,Apertura email,Alta,0.15,Revisar cartera
+2026-03-01,900123114,Migración Cloud,Email,Llamada contestada,Media,0.15,Interés en bundle
+2026-03-11,900123114,Convergencia Pyme,Email,Llamada contestada,Media,0.6,Sin feedback
+2026-03-15,900123115,Upsell Ciber,Email,Sin respuesta,Baja,0.3,Interés en bundle

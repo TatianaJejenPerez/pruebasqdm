@@ -1,0 +1,13 @@
+﻿nit,razon_social,vertical,ciudad,estado_cliente,ejecutivo,canal_principal,segmento,autorizacion_datos,prioridad_cartera,flag_contactable
+900123111,AgroAndes SAS,Agroindustria,Bogotá,Activo,Ana Ruiz,Directo,Mediana,Sí,2,1
+900123112,Retail Nova SAS,Retail,Medellín,Activo,Carlos Díaz,Indirecto,Pyme,Sí,3,1
+900123113,LogiTrans Colombia,Servicios,Cali,Activo,Laura Méndez,Directo,Mediana,Sí,3,1
+900123114,Farmatech Integral,Salud,Bogotá,Activo,Juan Pérez,Digital,Pyme,Sí,2,0
+900123115,Industrias Orbe,Manufactura,Barranquilla,Activo,Diana León,Directo,Pyme,Sí,1,1
+900123116,SmartCity Soluciones,Tecnología,Bogotá,Activo,Mateo Rojas,Digital,Gran Empresa,Sí,3,1
+900123117,Distribuciones Delta,Retail,Bucaramanga,Suspendido,Ana Ruiz,Indirecto,Pyme,Sí,3,1
+900123118,Constructora Horizonte,Construcción,Bogotá,Activo,Carlos Díaz,Directo,Gran Empresa,Sí,1,1
+900123119,Café Monteluna,Agroindustria,Manizales,Activo,Laura Méndez,Indirecto,Pyme,No,2,1
+900123120,Grupo Educa Red,Educación,Bogotá,Activo,Juan Pérez,Digital,Pyme,No,3,1
+900123121,Textiles Prisma,Manufactura,Medellín,Activo,Diana León,Directo,Pyme,Sí,3,1
+900123122,ServiExpress SAS,Servicios,Cali,Activo,Mateo Rojas,Indirecto,Pyme,No,1,1
